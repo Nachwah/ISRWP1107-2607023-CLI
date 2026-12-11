@@ -1,0 +1,13 @@
+# Praktikum CLI ISRWP1107
+Nama: Siti Nachwah Qoth R
+NIM: 2607023
+Kelas: Sisfo A
+## Tujuan
+Menggunakan CLI untuk operasi berkas dan navigasi.
+## Struktur Folder
+- dokumen: berkas latihan awal
+- data: salinan berkas latihan awal
+- arsip: berkas yang dipindahkan
+- skrip: skrip Bash sederhana
+## Perintah yang Dipelajari
+pwd, ls, cd, mkdir, touch, cat, cp, mv, find
