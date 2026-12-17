@@ -1,5 +1,5 @@
 # Praktikum CLI ISRWP1107
-Nama: Siti Nachwah Qoth R
+Nama: Siti Nachwah Qoth Runnada
 NIM: 2607023
 Kelas: Sisfo A
 ## Tujuan
